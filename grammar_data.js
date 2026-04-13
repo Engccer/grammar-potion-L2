@@ -382,9 +382,9 @@ const GRAMMAR_DATA = {
             {
               prompt: "(2) Sarah ( _____ / not can ) answer the phone now.",
               sentence: "Sarah _____ answer the phone now.",
-              blocks: ["cannot", "not can", "don't", "isn't"],
-              answer: ["cannot"],
-              explanation: "can의 부정 → cannot (not can은 틀린 형태)"
+              blocks: ["can't", "not can", "don't", "isn't"],
+              answer: ["can't"],
+              explanation: "can의 부정 → can't (not can은 틀린 형태)"
             },
             {
               prompt: "(3) He can ( _____ / climbs ) the tree in the garden.",
